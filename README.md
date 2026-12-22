@@ -23,6 +23,7 @@ End-to-end data analysis project built on the **Sample Superstore** dataset usin
 ![Sales vs Profit by Category](charts/profit_by_category.png)
 ![Loss-Making Sub-Categories](charts/top_losses_subcategories.png)
 ![Monthly Sales Trend](charts/monthly_sales_trend.png)
+- [Interactive Tableau Dashboard](https://public.tableau.com/app/profile/YOUR_PROFILE/viz/YOUR_VIZ)
 
 ## Project Structure
 - `data/raw/` — Original dataset
